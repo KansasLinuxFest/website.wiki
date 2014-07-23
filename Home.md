@@ -7,6 +7,7 @@
 
 * KU ACM 
  * http://people.eecs.ku.edu/~acm/
+ * President: Aleksander Eskilson @aleksanderesk 
 
 * Department of Electrical Engineering & Computer Science 
  * http://www.eecs.ku.edu/ 
