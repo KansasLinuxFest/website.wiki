@@ -24,7 +24,7 @@ Contact Number
 Phone: (785)864-7354
 Fax: (785)864-0387
 email: info@ittc.ku.edu
-
+* Director Perry Alexander: alex@ittc.ku.edu, (785) 864-7741 
 
 * KU ACM 
  * http://people.eecs.ku.edu/~acm/
