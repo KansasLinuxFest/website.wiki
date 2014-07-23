@@ -2,8 +2,10 @@
 
 * KU Engineering Student Council http://www.kuesc.engr.ku.edu/ (785) 864-5641 https://www.facebook.com/kuesc?fref=nf
 * KU ACM http://people.eecs.ku.edu/~acm/
+* Department of Electrical Engineering & Computer Science 1520 West 15th Street 2001 Eaton Hall  Lawrence, KS 66045-7608 (785) 864-4620 
 
-# Companies using linux in kansas
+
+# Companies using Linux in kansas
 
 * Garmin
 * Perceptive software
@@ -11,7 +13,8 @@
 * Cerner
 * First National of Nebraska Inc.
 * Trans Union LLC
-* payless shoe source
+* Payless shoe source
+* Xpanxion, 
 * Remote-Learner - www.remote-learner.net/
 * Fort Hays State University
 * Lowen Corporation http://www.lowen.com
