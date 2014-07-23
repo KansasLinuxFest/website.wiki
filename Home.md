@@ -11,18 +11,38 @@ Full List: https://rockchalkcentral.ku.edu/organizations
 
 * IEEE (Institute of Electrical and Electronics Engineers)
  * http://www.ieeeku.org/
+ * 1520 West 15th Street
+ * Lawrence, KS 66045-7621
+ * ku.ieee1@gmail.com
+ 
+
+* Information and Telecommunication Technology Center
+University of Kansas
+2335 Irving Hill Road
+Lawrence, KS 66045-7559
+Contact Number
+Phone: (785)864-7354
+Fax: (785)864-0387
+email: info@ittc.ku.edu
+
 
 * KU ACM 
  * http://people.eecs.ku.edu/~acm/
  * President: Aleksander Eskilson https://github.com/aleksanderesk
+KU.USGBC@gmail.com
 
 * Department of Electrical Engineering & Computer Science 
  * http://www.eecs.ku.edu/ 
  * (785) 864-4620  
  * 1520 West 15th Street 2001 Eaton Hall Lawrence, KS 66045-7608 
+ * chair : victor frost vsfrost@ku.edu
+
+* United States Green Building Council
+ * email KU.USGBC@gmail.com
+ * https://ceae.ku.edu/university-kansas-student-chapter-usgbc
 
 
-# Companies using Linux in kansas
+# Companies using Linux in Kansas
 
 * Garmin
 * Perceptive software
