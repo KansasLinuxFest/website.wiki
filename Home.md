@@ -1,9 +1,16 @@
 # Student Organizations at KU
+Full List: https://rockchalkcentral.ku.edu/organizations
 
 * KU Engineering Student Council 
  * http://www.kuesc.engr.ku.edu/
  * (785) 864-5641 
  * Facebook https://www.facebook.com/kuesc?fref=nf
+
+* Physics & Engineering Student Organization
+ * President : Pierson Brooks Sargent pb.sargent@ku.edu
+
+* IEEE (Institute of Electrical and Electronics Engineers)
+ * http://www.ieeeku.org/
 
 * KU ACM 
  * http://people.eecs.ku.edu/~acm/
