@@ -1,8 +1,17 @@
 # Student Organizations at KU
 
-* KU Engineering Student Council http://www.kuesc.engr.ku.edu/ (785) 864-5641 https://www.facebook.com/kuesc?fref=nf
-* KU ACM http://people.eecs.ku.edu/~acm/
-* Department of Electrical Engineering & Computer Science 1520 West 15th Street 2001 Eaton Hall  Lawrence, KS 66045-7608 (785) 864-4620 
+* KU Engineering Student Council 
+ * http://www.kuesc.engr.ku.edu/
+ * (785) 864-5641 
+ * Facebook https://www.facebook.com/kuesc?fref=nf
+
+* KU ACM 
+ * http://people.eecs.ku.edu/~acm/
+
+* Department of Electrical Engineering & Computer Science 
+ * http://www.eecs.ku.edu/ 
+ * (785) 864-4620  
+ * 1520 West 15th Street 2001 Eaton Hall Lawrence, KS 66045-7608 
 
 
 # Companies using Linux in kansas
