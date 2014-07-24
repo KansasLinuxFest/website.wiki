@@ -151,6 +151,7 @@ KU.USGBC@gmail.com
 * Layered Technologies http://www.layeredtech.com/
 * Kansas Dept of Commerce at America's Job Link Alliance (AJLA)
 * Kansas City Power & Light
+* C2FO https://c2fo.com
    
 ## Nearby States
 * Micron Technology, Boise, Idaho Area
